@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0a0f0a;
+    color: white;
+}
+
+/* NAV spacing fix (important if navbar fixed) */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* SECTION */
+.progress-section {
+    padding: 140px 80px 80px;
+    background: #0d140d;
+    min-height: 100vh;
+}
+
+.section-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* TITLE */
+.progress-section h2 {
+    font-size: 38px;
+    color: #00ff88;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    opacity: 0.8;
+    margin-bottom: 50px;
+    font-size: 18px;
+}
+
+/* GRID */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.skill-card {
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    border-color: #00ff88;
+    box-shadow: 0 0 15px rgba(0,255,136,0.2);
+}
+
+/* ICON */
+.skill-icon {
+    font-size: 45px;
+    color: #00ff88;
+    margin-bottom: 12px;
+    display: block;
+}
+
+/* TEXT */
+.skill-card h3 {
+    color: #00ff88;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    opacity: 0.85;
+    line-height: 1.5;
+}
+
+/* NOTE */
+.progress-note {
+    text-align: center;
+    margin-top: 60px;
+    opacity: 0.75;
+    font-size: 16px;
+}
+
+/* BACK BUTTON */
+.back-button {
+    display: inline-block;
+    color: #00ff88;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #00ff88;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #00ff88;
+    color: black;
+}
